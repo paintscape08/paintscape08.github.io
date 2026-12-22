@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII Video Art</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>ASCII VIDEO</h1>
+        <p class="subtitle">A different perspective</p>
+
+        <div class="screen">
+            <pre id="asciiOutput"></pre>
+        </div>
+
+        <video id="sourceVideo" src="video.mp4"
+               autoplay muted loop playsinline></video>
+
+        <div class="controls">
+            <label for="videoUpload" class="upload-btn">
+                Upload Video
+            </label>
+            <input type="file" id="videoUpload" accept="video/*">
+
+            <button id="playPauseBtn">Pause</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
